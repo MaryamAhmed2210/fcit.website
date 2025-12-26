@@ -1,0 +1,24 @@
+
+.tab {
+    width: 100%;
+    border-collapse: collapse;
+    background-color:  #b75239;
+    color:#ddd;
+}
+th {
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+   
+}
+
+td {
+    padding: 12px;
+   
+}
+
+tr:hover {
+    background-color: #971125d2;
+}
+
+
